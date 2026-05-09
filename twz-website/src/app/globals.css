@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a5f;
+  --color-primary-light: #2d5a8e;
+  --color-primary-dark: #0f2440;
+  --color-secondary: #e8b931;
+  --color-secondary-light: #f0d060;
+  --color-accent: #00a651;
+  --color-surface: #f8fafc;
+  --color-admin-sidebar: #1e293b;
+  --color-admin-bg: #f1f5f9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans Thai", "Inter", sans-serif;
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    to right,
+    rgba(30, 58, 95, 0.9) 0%,
+    rgba(30, 58, 95, 0.6) 50%,
+    rgba(30, 58, 95, 0.2) 100%
+  );
+}
